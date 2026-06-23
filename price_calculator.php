@@ -2,7 +2,7 @@
 $product_name = "ノートパソコン"; //商品名
 $price = 80000; //商品単価
 $quantity = 2; //購入個数
-$tax_rate = 0.1; //消費税率（１０％）
+$tax_rate = 0.05; //消費税率（１０％）
 
 echo "商品名: " . $product_name . "<br>";
 echo "単価: " . $price . "<br>";
